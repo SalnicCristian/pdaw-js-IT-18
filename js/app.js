@@ -3,6 +3,8 @@ const weightInput = document.getElementById('weight');
 const minutesError = document.getElementById('minutes-error');
 const weightError = document.getElementById('weight-error');
 const result = document.getElementById('result');
+const resultText = document.getElementById('result-text');
+const verdict = document.getElementById('verdict');
 
 document.getElementById('calc').addEventListener('click', function () {
     const minutes = Number(minutesInput.value);
@@ -31,4 +33,21 @@ document.getElementById('calc').addEventListener('click', function () {
         result.style.display = 'none';
         return;
     }
+
+    const kcal = Math.round(minutes * weight / 10);
+    result.classList.remove('usor', 'bun', 'intens');
+
+    if (kcal < 300) {
+        verdict.textContent = 'Antrenament ușor';
+        result.classList.add('usor');
+    } else if (kcal < 600) {
+        verdict.textContent = 'Antrenament bun';
+        result.classList.add('bun');
+    } else {
+        verdict.textContent = 'Antrenament intens!';
+        result.classList.add('intens');
+    }
+
+    resultText.textContent = 'Ai ars ' + kcal + ' kcal';
+    result.style.display = 'block';
 });

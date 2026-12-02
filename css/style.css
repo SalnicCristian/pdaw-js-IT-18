@@ -93,6 +93,16 @@ button{
     font-size: 14px;
 }
 
-input.invalid {
+input.invalid{
     border-color: #e63946;
+}
+
+.result.usor{
+    background-color: #2a9d8f;
+}
+.result.bun{
+    background-color: #e9a03b;
+}
+.result.intens{
+    background-color: #c0392b;
 }
