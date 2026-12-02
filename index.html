@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SetPoint.com</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <div class="divbox">
+        <h1>🎾 Clubul de tenis Set Point</h1>
+        <p class="subtitle">Câte calorii ai ars la antrenament?</p>
+
+        <label for="minutes">Durata, minute</label>
+        <input type="text" id="minutes">
+        <p class="error" id="minutes-error">Între 10 și 240 de minute</p>
+
+        <label for="weight">Greutatea, kg</label>
+        <input type="text" id="weight">
+        <p class="error" id="weight-error">Greutatea e între 30 și 150 kg</p>
+
+        <button id="calc">Calculează</button>
+
+        <div class="result" id="result">
+            <p class="result-text" id="result-text"></p>
+            <p class="verdict" id="verdict"></p>
+        </div>
+    </div>
+
+    <script src="js/app.js"></script>
+</body>
+</html>
