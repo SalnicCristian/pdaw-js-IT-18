@@ -50,4 +50,17 @@ document.getElementById('calc').addEventListener('click', function () {
 
     resultText.textContent = 'Ai ars ' + kcal + ' kcal';
     result.style.display = 'block';
+
+    document.getElementById('clear').addEventListener('click', function () {
+        minutesInput.value = '';
+        weightInput.value = '';
+
+        minutesInput.classList.remove('invalid');
+        weightInput.classList.remove('invalid');
+
+        minutesError.style.display = 'none';
+        weightError.style.display = 'none';
+
+        result.style.display = 'none';
+    });
 });

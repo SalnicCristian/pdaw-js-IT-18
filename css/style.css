@@ -106,3 +106,10 @@ input.invalid{
 .result.intens{
     background-color: #c0392b;
 }
+
+button.secondary{
+    margin-top: 10px;
+    border: 2px solid #bc6c25;
+    background-color: #fff;
+    color: #bc6c25;
+}
